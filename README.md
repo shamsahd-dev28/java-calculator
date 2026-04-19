@@ -11,3 +11,6 @@ This is a simple calculator project built using Java.
 ## How to Run
 - Compile: javac Calculator.java
 - Run: java Calculator
+
+  Developed by Shamshad Khan
+  
